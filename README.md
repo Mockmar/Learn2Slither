@@ -50,16 +50,20 @@ pygame
 ## 🔧 Installation
 
 1. Clonez le dépôt ou copiez les fichiers dans votre dossier local :
-   ```bash
+
+```bash
 git clone <url_du_projet>
 cd Learn2Slither
-```  
+```
+
 2. Créez un environnement virtuel (optionnel mais recommandé) :
-   ```bash
+
+```bash
 python -m venv venv
 source venv/bin/activate    # sur macOS/Linux
 venv\Scripts\activate     # sur Windows
 ```  
+
 3. Installez les dépendances (voir section précédente).
 
 ---
